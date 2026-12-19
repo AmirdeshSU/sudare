@@ -13,8 +13,10 @@ on your side.
 > visitors from behind one: she could see them, they could not see her, and only she
 > ever raised the blind.
 
-**Status:** all four phases built: the core library, the CLI, the Python package, the
-HTTP API server and the web UI with an in-browser masking playground. Not yet released.
+**Status:** [v0.1.0](https://github.com/AmirdeshSU/sudare/releases/tag/v0.1.0) is out:
+the core library, the CLI, the Python package, the HTTP API server and the web UI with
+an in-browser masking playground. Pre-1.0, so expect breaking changes between minor
+versions.
 
 **Try the masking in your browser:** https://amirdeshsu.github.io/sudare/ (runs locally
 in the page; nothing you paste is sent anywhere).
@@ -24,7 +26,12 @@ See [CHANGELOG.md](CHANGELOG.md).
 ## Quickstart
 
 ```sh
-# Build (Rust 1.88+)
+# Prebuilt Linux x86_64 binary from the v0.1.0 release
+curl -sSfLO https://github.com/AmirdeshSU/sudare/releases/download/v0.1.0/sudare-v0.1.0-linux-x86_64.tar.gz
+curl -sSfLO https://github.com/AmirdeshSU/sudare/releases/download/v0.1.0/SHA256SUMS
+sha256sum --ignore-missing -c SHA256SUMS && tar xzf sudare-v0.1.0-linux-x86_64.tar.gz
+
+# Or build from source (Rust 1.88+)
 cargo install --path crates/sudare-cli
 
 # A local model; nothing leaves the machine at all

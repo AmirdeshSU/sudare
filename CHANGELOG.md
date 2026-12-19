@@ -1,6 +1,8 @@
 # Changelog
 
-## Unreleased: SIEM connectors
+## Unreleased
+
+## 0.1.0 (2026-11-15): SIEM connectors, first release
 
 ### Added
 - FortiSIEM connector, pull only: `sudare pull fortisiem <incident>` and
