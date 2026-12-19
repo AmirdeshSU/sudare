@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security issue or masking miss
+    url: https://github.com/AmirdeshSU/sudare/blob/main/SECURITY.md
+    about: A value that should be masked but reached a provider is a security bug. Report it privately, not as a public issue.

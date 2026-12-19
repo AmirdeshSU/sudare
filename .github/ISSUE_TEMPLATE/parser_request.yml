@@ -1,0 +1,29 @@
+name: Log format or connector request
+description: Ask for a new parser, TOML mapping or SIEM connector.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Sudare only maps layouts that are **publicly documented**. Link the vendor's
+        documentation, and give a sample built from synthetic values only.
+        Many JSON formats need no Rust at all: see
+        [Add a parser](https://github.com/AmirdeshSU/sudare/blob/main/CONTRIBUTING.md#add-a-parser).
+  - type: input
+    id: product
+    attributes:
+      label: Product and export format
+      placeholder: e.g. Wazuh alerts.json, Splunk REST search results
+    validations:
+      required: true
+  - type: input
+    id: docs
+    attributes:
+      label: Link to the public documentation of the format
+    validations:
+      required: true
+  - type: textarea
+    id: sample
+    attributes:
+      label: Synthetic sample
+      render: text

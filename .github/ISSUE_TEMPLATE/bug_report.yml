@@ -1,0 +1,37 @@
+name: Bug report
+description: Something in Sudare doesn't work as documented.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **No real logs, ever.** Use documentation IP ranges (192.0.2.0/24, 198.51.100.0/24,
+        203.0.113.0/24, 2001:db8::/32), `example.com` / `example.org` and invented names.
+        If a sensitive value was **not masked** before reaching a provider, stop here and
+        follow [SECURITY.md](https://github.com/AmirdeshSU/sudare/blob/main/SECURITY.md) instead.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Output of `sudare --version`, or the commit you built.
+    validations:
+      required: true
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Where
+      options: [CLI, Server / web UI, Standalone browser app, Python package, Docker / deploy]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what you expected
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps and a synthetic sample
+      description: The command you ran and the smallest synthetic input that shows the problem.
+      render: shell

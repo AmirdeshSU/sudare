@@ -15,6 +15,10 @@ edition = "2024"
 license = "Apache-2.0"
 rust-version = "1.88"
 authors = ["Sudare contributors"]
+repository = "https://github.com/AmirdeshSU/sudare"
+homepage = "https://amirdeshsu.github.io/sudare/"
+keywords = ["security", "siem", "llm", "masking", "soc"]
+categories = ["command-line-utilities", "parsing", "text-processing"]
 
 [workspace.dependencies]
 sudare-core = { path = "crates/sudare-core", version = "0.1.0" }
